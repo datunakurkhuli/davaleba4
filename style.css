@@ -1,0 +1,13 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+.table_team {
+    border: 1px solid black
+}
+th {
+    border: 1px solid black;
+}
+td {
+    border: 1px solid black;
+}
